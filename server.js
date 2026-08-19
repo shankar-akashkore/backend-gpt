@@ -26,6 +26,12 @@ const connectDB = async() => {
     }
 }
 
+app.get("/test", (req, res) => {
+    res.json({
+        msg: "Test was Successful"
+    })
+})
+
 
 // app.post("/test", async (req, res) => {
 //     const options = {
