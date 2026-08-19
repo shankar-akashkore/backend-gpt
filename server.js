@@ -28,7 +28,7 @@ const connectDB = async() => {
 
 app.get("/test", (req, res) => {
     res.json({
-        msg: "Test was Successful"
+        msg: "HarHari Test was Successful"
     })
 })
 
